@@ -12,3 +12,8 @@ const lightbox = new PhotoSwipeLightbox({
 lightbox.init();
 </script>
 {{- end -}}
+
+{{- if .HasShortcode "wine-list" -}}
+{{- $wineList := resources.Get "js/wine-list.js" | minify | fingerprint "sha256" }}
+<script src="{{ $wineList.RelPermalink }}" integrity="{{ $wineList.Data.Integrity }}" defer></script>
+{{- end -}}

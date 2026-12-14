@@ -1,0 +1,123 @@
+{{- /* Renders assets/data/wines.csv. Refresh it with `just update-wines`. */ -}}
+{{- $rows := resources.Get "data/wines.csv" | transform.Unmarshal -}}
+{{- $header := index $rows 0 -}}
+
+{{- /* Spelling fixes, so one variety does not show up twice in the filter. */ -}}
+{{- $varietyFixes := dict "Bourdeaux" "Bordeaux" "Chardonay" "Chardonnay" "Reisling" "Riesling" "Voignier" "Viognier" -}}
+{{- $usStates := slice "California" "Oregon" "Washington" -}}
+{{- $months := dict "Jan" "01" "Feb" "02" "Mar" "03" "Apr" "04" "May" "05" "Jun" "06" "Jul" "07" "Aug" "08" "Sep" "09" "Oct" "10" "Nov" "11" "Dec" "12" -}}
+
+{{- $wines := slice -}}
+{{- $varieties := slice -}}
+{{- $wineries := slice -}}
+{{- range after 1 $rows -}}
+  {{- $row := dict -}}
+  {{- range $i, $value := . -}}
+    {{- $row = merge $row (dict (index $header $i) (strings.TrimSpace $value)) -}}
+  {{- end -}}
+
+  {{- $variety := index $row "Variety" -}}
+  {{- $variety = index $varietyFixes $variety | default $variety -}}
+  {{- $state := index $row "State_Province" -}}
+  {{- $country := index $row "Country" -}}
+  {{- if and (not $country) (in $usStates $state) -}}{{- $country = "United States" -}}{{- end -}}
+
+  {{- /* "11-Mar-2011" becomes "2011-03-11". Notes such as "Gave as Gift" sort last. */ -}}
+  {{- $opened := index $row "Opened" -}}
+  {{- $sortKey := "" -}}
+  {{- $parts := split $opened "-" -}}
+  {{- if eq (len $parts) 3 -}}
+    {{- $sortKey = printf "%s-%s-%s" (index $parts 2) (index $months (index $parts 1)) (index $parts 0) -}}
+  {{- else if findRE `^\d{4}$` $opened -}}
+    {{- /* A bare year stays non-numeric so it compares as text with full dates. */ -}}
+    {{- $sortKey = printf "%s-00-00" $opened -}}
+  {{- end -}}
+
+  {{- $wines = $wines | append (dict
+    "year" (index $row "Year")
+    "variety" $variety
+    "winery" (index $row "Winery")
+    "region" (index $row "Appellation/Region")
+    "city" (index $row "City")
+    "state" $state
+    "country" $country
+    "opened" $opened
+    "rating" (index $row "Rating (out of 5)")
+    "sortKey" $sortKey
+  ) -}}
+  {{- with $variety -}}{{- $varieties = $varieties | append . -}}{{- end -}}
+  {{- with index $row "Winery" -}}{{- $wineries = $wineries | append . -}}{{- end -}}
+{{- end -}}
+
+<div class="wine-list not-prose">
+  <form class="wine-list__filters" role="search" aria-label="Filter wines" hidden>
+    <label>
+      <span>Search</span>
+      <input type="search" name="q" autocomplete="off" placeholder="Region, city, year..." />
+    </label>
+    <label>
+      <span>Variety</span>
+      <select name="variety">
+        <option value="">All varieties</option>
+        {{- range sort (uniq $varieties) }}
+        <option>{{ . }}</option>
+        {{- end }}
+      </select>
+    </label>
+    <label>
+      <span>Winery</span>
+      <select name="winery">
+        <option value="">All wineries</option>
+        {{- range sort (uniq $wineries) }}
+        <option>{{ . }}</option>
+        {{- end }}
+      </select>
+    </label>
+    <label class="wine-list__sort">
+      <span>Sort by</span>
+      {{- /* Values are "column:direction", counting columns from 0. */}}
+      <select name="sort">
+        <option value="7:desc">Opened, newest first</option>
+        <option value="7:asc">Opened, oldest first</option>
+        <option value="8:desc">Rating, highest first</option>
+        <option value="0:desc">Year, newest first</option>
+        <option value="0:asc">Year, oldest first</option>
+        <option value="1:asc">Variety, A to Z</option>
+        <option value="2:asc">Winery, A to Z</option>
+      </select>
+    </label>
+    <button type="reset">Clear</button>
+  </form>
+
+  <p class="wine-list__count" aria-live="polite">{{ len $wines }} wines</p>
+
+  <table>
+    <thead>
+      <tr>
+        {{- range slice "Year" "Variety" "Winery" "Appellation/Region" "City" "State" "Country" "Opened" "Rating" }}
+        <th scope="col">{{ . }}</th>
+        {{- end }}
+      </tr>
+    </thead>
+    <tbody>
+      {{- range sort $wines "sortKey" "desc" }}
+      <tr data-variety="{{ .variety }}" data-winery="{{ .winery }}">
+        <td data-label="Year">{{ .year }}</td>
+        <td data-label="Variety">{{ .variety }}</td>
+        <td data-label="Winery">{{ .winery }}</td>
+        <td data-label="Region">{{ .region }}</td>
+        <td data-label="City">{{ .city }}</td>
+        <td data-label="State">{{ .state }}</td>
+        <td data-label="Country">{{ .country }}</td>
+        <td data-label="Opened" data-sort="{{ .sortKey }}">{{ .opened }}</td>
+        <td data-label="Rating" data-sort="{{ .rating }}">
+          {{- if ne .rating "" -}}
+            {{- $stars := int .rating -}}
+            <span class="wine-list__stars" role="img" aria-label="{{ $stars }} out of 5">{{ strings.Repeat $stars "★" }}{{ strings.Repeat (sub 5 $stars) "☆" }}</span>
+          {{- end -}}
+        </td>
+      </tr>
+      {{- end }}
+    </tbody>
+  </table>
+</div>
