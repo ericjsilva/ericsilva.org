@@ -26,7 +26,7 @@ Guidance for agents (e.g., Claude) when working in this repository: Eric Silva's
 The project uses `just` as a task runner (see `justfile`):
 
 - `just install` — install dependencies with pnpm
-- `just serve` — run a Hugo dev server inside Docker (`peaceiris/hugo:latest-mod`) at `http://localhost:1313`, with drafts and future content enabled
+- `just serve` — run a Hugo dev server inside Docker (`ghcr.io/gohugoio/hugo:v0.171.0`) at `http://localhost:1313`, with drafts and future content enabled
 - `just convert-images <directory>` — convert `IMG_*` photos in a directory to WebP via `scripts/convert_images.sh` (ImageMagick); the script's default naming pattern is per-project (e.g. `printer-stand-XX.webp`) and needs the prefix adjusted per post
 - `just format` — format with Biome (`pnpm exec biome format --write .`)
 - `just lint` — lint with Biome and rumdl (`pnpm exec biome lint .` and `pnpm exec rumdl check .`)

@@ -50,3 +50,161 @@
 		transition: none;
 	}
 }
+
+/* Wine list: let this page's content column use the full site width. */
+.prose > div:has(> .wine-list) {
+	max-width: none;
+}
+
+.prose > div > p:has(~ .wine-list) {
+	max-width: 65ch;
+}
+
+.wine-list {
+	font-size: 0.875rem;
+}
+
+.wine-list__filters {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: end;
+	gap: 0.75rem;
+}
+
+.wine-list__filters[hidden] {
+	display: none;
+}
+
+.wine-list__filters label {
+	display: flex;
+	flex: 1 1 12rem;
+	flex-direction: column;
+	gap: 0.25rem;
+	font-weight: 600;
+}
+
+.wine-list__filters input,
+.wine-list__filters select,
+.wine-list__filters button {
+	border: 1px solid rgba(128, 128, 128, 0.4);
+	border-radius: 6px;
+	background-color: transparent;
+	padding: 0.5rem 0.75rem;
+	font-weight: 400;
+}
+
+.wine-list__filters select {
+	padding-right: 2.5rem;
+}
+
+.wine-list__filters option {
+	color: #000;
+	background: #fff;
+}
+
+.wine-list__count {
+	margin: 0.75rem 0;
+	opacity: 0.7;
+}
+
+.wine-list table {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+.wine-list th,
+.wine-list td {
+	border-bottom: 1px solid rgba(128, 128, 128, 0.25);
+	padding: 0.5rem;
+	text-align: left;
+	vertical-align: top;
+}
+
+.wine-list th button {
+	cursor: pointer;
+	font-weight: inherit;
+	text-align: left;
+	white-space: nowrap;
+}
+
+.wine-list th button::after {
+	content: "\2195\FE0E";
+	margin-left: 0.25rem;
+	opacity: 0.35;
+}
+
+.wine-list th[aria-sort="ascending"] button::after {
+	content: "\2191";
+	opacity: 1;
+}
+
+.wine-list th[aria-sort="descending"] button::after {
+	content: "\2193";
+	opacity: 1;
+}
+
+/* The headers do the sorting on wide screens. */
+@media (min-width: 801px) {
+	.wine-list__filters .wine-list__sort {
+		display: none;
+	}
+}
+
+.wine-list__stars {
+	white-space: nowrap;
+}
+
+/* Narrow screens: each wine becomes a small card. */
+@media (max-width: 800px) {
+	.wine-list thead {
+		display: none;
+	}
+
+	.wine-list table,
+	.wine-list tbody {
+		display: block;
+	}
+
+	.wine-list tr {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 0.25rem 0.75rem;
+		border-bottom: 1px solid rgba(128, 128, 128, 0.4);
+		padding: 0.75rem 0;
+	}
+
+	.wine-list tr[hidden] {
+		display: none;
+	}
+
+	.wine-list td {
+		border: 0;
+		padding: 0;
+	}
+
+	.wine-list td:empty {
+		display: none;
+	}
+
+	.wine-list td::before {
+		content: attr(data-label);
+		display: block;
+		font-size: 0.75rem;
+		opacity: 0.6;
+	}
+}
+
+/* Header menu, now with Wine: wrap on mid-size screens instead of overflowing. */
+@media (min-width: 640px) {
+	header nav ul {
+		flex-wrap: wrap;
+		justify-content: flex-end;
+	}
+}
+
+/* Tighter spacing so the menu stays on one line on wide screens. */
+@media (min-width: 1024px) {
+	header nav ul li:not(:last-child) {
+		margin-inline-end: 1.25rem;
+	}
+}
