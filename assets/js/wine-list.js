@@ -10,8 +10,8 @@ const collator = new Intl.Collator("en", {
 	sensitivity: "base",
 });
 
-// Year, Opened and Rating start with the newest or highest on the first click.
-const descendingFirst = new Set([0, 7, 8]);
+// Year, Opened, Rating and Points start with the newest or highest on the first click.
+const descendingFirst = new Set([0, 7, 8, 9]);
 
 const cellValue = (row, column) => {
 	const cell = row.cells[column];
