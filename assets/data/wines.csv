@@ -1,130 +1,132 @@
-Year,Variety,Winery,Vineyard,Appellation/Region,City,State_Province,Country,Food Pairing,Drink By,Opened,Rating (out of 5)
-2009,Pinot Noir,Green Groves,Green Groves,"Russian River Valley, Sonoma County",,California,,"beef stew, or prime rib",2017,11-Mar-2011,5
-2009,Sauvignon Blanc,Bodega Mariposa Cellars,Assorted,,,California,,"salad w/ fruit-based dressed, or shrimp",2012,14-Mar-2011,4
-2009,Zinfandel,Long Street Winery,Assorted,,,California,,pizza or pasta dishes,2013,17-Mar-2011,4
-2009,Cabernet Sauvignon,Silver Pony Ranch,Assorted,Mendocino County,,California,,"burger w/ grilled onions, or pot roast",2013,14-Apr-2011,4
-2009,Merlot,Bramble Ridge,Assorted,Sonoma County,Santa Rosa,California,,,2013,20-Apr-2011,4
-2009,Sauvignon Blanc,Bridge Trail Vineyards,Assorted,,,California,,"shellfish, or crab cakes",2013,13-May-2011,4
-2009,Chardonnay,Jones Bridge Winery,Assorted,Sonoma County,Santa Rosa,California,,"chicken-noodle casserole, grilled cheese",2013,25-May-2011,4
-2009,Sauvignon Blanc,Willow Springs Cellars,Assorted,Sonoma County,Santa Rosa,California,,"shellfish, fish-based soup",2013,25-May-2011,4
-2009,Cabernet Sauvignon,Hooper's Hall,Assorted,Sonoma County,Santa Rosa,California,,grilled burger w/ provolone,2013,13-Aug-2011,4
-2009,Pinot Grigio,Charing Cross,Assorted,Monterey County,,California,,"fish drizzled w/ lemon, or pasta with a white sauce",2012,17-Nov-2011,4
-2006,Pinot Noir,La Crema,Assorted,Sonoma County,Santa Rosa,California,,"beef stew, prime rib, steak",2012,19-Nov-2011,5
-2009,Pinot Grigio,Ashford Cellars,,Monterey County,,California,,"seared scallops in lemon-butter sauce, or chicken fried steak",2012,24-Nov-2011,4
-2010,Voignier,Clark Road Vitners,Matt Manna Ranch,,Clarksburg,California,,"Chinese-style orange chicken, or fruit-based salad",2013,24-Nov-2011,4
-2009,Sauvignon Blanc,Cross Creek Winery,Assorted,Sonoma County,Santa Rosa,California,,"grilled shrimp, or crab cakes",2012,24-Nov-2011,4
-2009,Syrah,Olivia's Choice,Assorted,Sonoma County,Santa Rosa,California,,"lamb stew, or barbecued chicken",2013,24-Nov-2011,4
-2010,Shiraz-Cabernet Sauvignon,Penman Family,Penman Family,,,,South Eastern Australia,"lamb chops, or a pepper steak",2014,24-Nov-2011,5
-2009,Merlot,Rock Gate Winery,Assorted,Sonoma County,Santa Rosa,California,,"meatloaf, or roast beef sandwich",2013,01-Feb-2012,4
-2009,Merlot,Alderwood Creek Vineyards,,Sonoma County,Santa Rosa,California,,"meatloaf, or pizza w/ black olives",2012,01-Apr-2012,4
-2009,Pinot Blanc,Indian Creek,Assorted,Sonoma County,Santa Rosa,California,,"chicken salad, or grilled fish",2013,11-Jul-2012,4
-2010,Merlot,Bridge Trail Vineyards,Assorted,,,California,,"grilled mushroom burger, cheese pizza",2013,23-Aug-2012,4
-2011,Pinot Noir,Viña Ventisquero,Assorted,Casablanca Valley,,,Chile,"seafood, or white meat dishes",2014,24-Dec-2012,5
-2010,Chardonnay,Drury Farm,Berton Family Vineyards,,,,South Eastern Australia,salmon cakes with saffron aioli,2014,27-Dec-2012,3
-2008,Pinot Noir,Chalone Vineyard,Chalone Vineyard,Sonoma County,,California,,"beef stew, prime rib, steak",2012,31-Dec-2012,4
-2009,Merlot,Camden Place Cellars,Assorted,,,California,,"beef-kabobs, or grilled cheddar burger",2013,20-Mar-2013,4
-2009,Malbec,Andes Nevados,Cruz de Piedra Vineyard,,Maipi,Mendoza,Argentina,"game meats, or pasta w/ red sauce",2013,14-Apr-2013,4
-2009,Merlot,Hill Haven Vineyards,Assorted,,,California,,"thin-sliced lamb sandwich, or Greek fare",2013,12-May-2013,4
-2009,Cabernet Sauvignon,Knoll Haven Winery,Assorted,,,California,,"pasta w/ red sauce, or a hamburger",2013,23-Jun-2013,5
-2009,Pinot Gris,Austin Cooper Cellars,Assorted,,,California,,"broiled halibut, or fried chicken",2013,14-Sep-2013,4
-2010,Merlot,Acrobat Cellars,Assorted,,,California,,"prime rib, or meatloaf",2014,29-Dec-2013,4
-2010,Pinot Grigio,Matchmaker,Assorted,San Luis Obispo County,,California,,"sweet ham, sausage, quiche, or vegetarian",2013,03-Jan-2014,4
-2010,Chardonnay,Braxton Hall,Assorted,,,California,,"pork chops, or halibut with a squeeze of lemon",2013,12-Jan-2014,5
-2009,Chardonnay,Cloudcrest Winery,Assorted,,,California,,"veal scallopini, or a boneless chicken breast",2013,14-Jan-2014,5
-2009,Cabernet Sauvignon,Ashfield Cellars,Assorted,,,California,,"grilled steak, or beef pot pie",2013,08-Apr-2014,4
-2009,Chardonnay,Silver Pony Ranch,Assorted,Mendocino County,,California,,"chicken, pork",2013,08-Jun-2014,5
-2011,Merlot,Indian Creek,Assorted,Sonoma County,,California,,"beef tenderloiin, or grilled pork chops",2014,09-Jun-2014,4
-2011,Bordeaux Blanc,Marquis Bataille,,France's Bordeaux Region,,,,oysters or sushi,2013,10-Jun-2014,5
-2011,Voignier,Clark Road Vitners,Matt Manna Ranch,,Clarksburg,California,,mildly spicy Chinese or Tex-Mex fare,2014,18-Jun-2014,4
-2012,Sauvignon Blanc,Camden Place Cellars,Assorted,,,California,,"grilled shrimp, or lemon chicken",2014,14-Jul-2014,5
-2011,Pinot Noir,Tarkettle,Assorted,Sonoma County,,California,,"prime rib au jus, or grilled salmon",2016,06-Aug-2014,5
-2010,Cabernet Sauvignon,Braxton Hall,Assorted,,,California,,"rack of lamb, or a French dip sandwich",2014,13-Aug-2014,5
-2012,Chenin Blanc,Matchmaker,Assorted,San Luis Obispo County,,California,,"vegetarian dishes, or summer salads",2016,23-Aug-2014,4
-2010,Sauvignon Blanc,T. Cassidy Wines,Assorted,,,California,,"lobster, scallops, or shrimp",Mid-2014,07-Dec-2014,4
-2011,Sauvignon Blanc,Long Street Winery,Assorted,,,California,,"shellfish, or lemon chicken",2014,11-Dec-2014,5
-2010,Sauvignon Blanc,Acrobat Cellars,Assorted,,,California,,"shellfish dishes, or lemon chicken",2013,14-Dec-2014,4
-2010,Cabernet Sauvignon,Crown Peak Winery,Assorted,,,California,,"grilled meats, or strong cheeses",2014,17-Dec-2014,4
-2010,Pinot Noir,The Fog,Assorted,Monterey County,,California,,"grilled salmon, or paprika sprinkled crab cakes",2015,24-Dec-2014,4
-2010,Pinot Noir,Ballard Lane,,Central Coast,,California,,"duck, or steak with mushrooms",2015,04-Jan-2015,4
-2010,Chardonnay,Iron Rock Cellars,Assorted,,,California,,pork chops w/ baked cinnamon apples,2014,28-Jan-2015,5
-2011,Merlot,El Tiburon Cellars,Assorted,,,California,,grilled chicken or mushroom pizza,2014,14-Feb-2015,4
-2010,Sauvignon Blanc,Knoll Haven Winery,Assorted,,,California,,"goat cheese, shellfish, curries",2013,21-Feb-2015,4
-2010,Chardonnay,Crown Peak Winery,Assorted,,,California,,"white fish, or pork chops",2014,10-Mar-2015,4
-2012,Shiraz,Wollombi Pass,Assorted,,,,South Eastern Australia,"lamb stew, or a pepperoni pizza",2014,04-Apr-2015,4
-2012,Cabernet Sauvignon,Felino,Viña Cobos,,Mendoza,,Argentina,,2016,22-Aug-2015,5
-2011,Merlot,Silver Pony Ranch,Assorted,Mendocino County,,California,,"red meat dishes, or grilled chicken",2014,20-Sep-2015,5
-2011,Macabeo,La Villa Real,La Villa Real,La Mancha Region,,,Spain,"seafood paella, Manchego cheese, or white meat chicken",2014,22-Sep-2015,4
-2009,Pinot Noir,Sinful Vine,Big Barrel Farm & Vineyard,"Williamette Valley, Oregon",,Oregon,,"grilled salmon, or a mushroom pizza",2015,27-Sep-2015,4
-2008,Zinfandel,Oakdale Vineyards,Assorted,,,California,,"barbecued meats, or pizza",2014,31-Oct-2015,5
-2011,Pinot Grigio,Matchmaker,Assorted,San Luis Obispo County,,California,,"seafood, or light pasta dishes",2014,02-Nov-2015,4
-2010,Chardonnay,Willow Springs Cellars,Assorted,,,California,,"chicken-noodle casserole, or turkey pot pie",2014,10-Nov-2015,5
-2010,Syrah,Cross Creek Winery,Assorted,,,California,,"beef stew, game dishes",2014,20-Nov-2015,5
-2012,Nero d'Avola,Viaggiatorre,,Terre Sicilianne,,,Italy,"eggplant and tomato pasta, or chili con carne",2015,29-Nov-2015,4
-2011,Merlot,Quail Hollow Winery,Assorted,,,California,,dark-meat chicken or turkey,2015,03-Dec-2015,4
-2011,Cabernet Sauvignon,Hill Haven Vineyards,Assorted,,,California,,lamb stew or meatloaf,2015,10-Dec-2015,4
-2011,Pinot Gris,Wild Brush Cellars,Assorted,Yakima Valley,,Washington,,"fish tacos, or grilled roasted chicken",2015,14-Dec-2015,4
-2011,Chardonnay-Semillon,Hilldale Rise,Assorted,,,,South Eastern Australia,"shellfish, or creamy clam chowder",2015,24-Dec-2015,4
-2012,Merlot,Cloudcrest Winery,Assorted,,,California,,"a grilled burger with cheddar cheese, or a roast beef sandwich",2015,28-Dec-2015,5
-2010,Pinot Noir,Smith and Son Wine Co.,Assorted,Santa Barbara County,King City,California,,,,08-Jan-2016,5
-2011,Cabernet Sauvignon,Mayfield Cellars,Assorted,,,California,,"roasted meats, or blue cheese",2015,15-Jan-2016,4
-2011,Shiraz,Doncaster Estate,Assorted,,,,South Eastern Australia,"grilled meats, or a four-cheese pizza",2015,22-Jan-2016,4
-2010,Cadillac Red Blend,Chateau Clos La Chapelle,Cotes de Bordeaux Cadillac,Bordeaux Region,,,France,grilled pork with rosemary,2015,29-Jan-2016,4
-2012,Merlot,Willow Springs Cellars,Assorted,,,California,,"charcuterie, or prime rib",2015,16-Feb-2016,4
-2011,Pinot Noir,The Ned 'Southern Valleys',,Southern Valleys Area,Marlborough,,New Zealand,duck or venison with a berry sauce,2016,28-Feb-2016,5
-2012,Cabernet Sauvignon,3 Muses Cellars,Assorted,,,California,,"a grilled burger with cheddar cheese, or a Philly cheesesteak sandwich",2016,25-Apr-2016,4
-2012,Chardonnay,Indian Creek,Assorted,,Santa Rosa,California,,,2015,19-Jun-2016,4
-2013,Pinot Noir,Martinelli,Martinelli,Russian River Valley,Windsor,California,,,2017,11-Jul-2016,5
-2012,Pinot Noir,Nu Wines,Assorted,Monterey County,,California,,"grilled salmon, or duck dishes",2016,29-Sep-2016,4
-2011,Pinot Noir,Freestone Hills,Freestone Hills,Sonoma County,,California,,,2016,28-Nov-2016,5
-2013,Chardonnay-Semillon,Doncaster Estate,Assorted,,,,South Eastern Australia,"fish tacos, or seared scallops",2017,09-Jan-2017,5
-2013,Cabernet Sauvignon,Indian Creek,Assorted,,Santa Rosa,California,,"a grilled steak, or lamb-based dishes",2016,14-Feb-2017,4
-2012,Pinot Noir,Kensington Familiy Cellars,Assorted,Sonoma County,,California,,"salmon, or a mushroom pizza",2016,26-Feb-2017,4
-2010,Cabernet Sauvignon,Jones Bridge Winery,Assorted,Sonoma County,Santa Rosa,California,,,2014,12-Mar-2017,4
-2013,Sauvignon Blanc,Heitz Cellars,Assorted,Napa Valley,St. Helena,California,,,2016,22-Mar-2017,4
-2013,Cabernet Sauvignon,Obsidian Ridge,Obsidian Ridge,"Red Hills Lake County, Napa Valley",Sonoma,California,,,2017,18-Apr-2017,5
-2012,Pinot Noir,Seraphim,Neuquen,"Patagonia, Argentina",,,,"ravioli, white meats, or risotto",2016,30-Apr-2017,4
-2010,Burgundy,Louis Jadot,Clos Des Guettes,Savigny-Lès-Beaune,,,France,,2016,03-May-2017,4
-2014,Carmenere,Casa Silva,Casa Silva,Valle de Colchagua,,,Chile,,2017,09-Jul-2017,5
-2013,Sauvignon Blanc,Duckhorn,Duckhorn,Napa Valley,St. Helena,California,,,2016,06-Aug-2017,4
-2012,Cabernet Sauvignon,Quail Hollow Winery,Assorted,,,California,,"lamb, or beef dishes",2016,07-Aug-2017,4
-2012,Cabernet Sauvignon,Camden Place Cellars,Assorted,,,California,,"beef pot pie, or beef stew",2016,Gave as Gift,
-2013,Sauvignon Blanc,3 Muses Cellars,Assorted,,Santa Rosa,California,,"shellfish, salads, or green vegetables",2016,Gave away as gift,
-2012,Merlot,Braxton Hall,Assorted,,,California,,"a Kobe burger with carmelized onions, or beef stew",2016,17-Dec-2017,4
-2012,Rouge,Domaine du Lirou,Domaine du Lirou,Languedoc Region,,,France,"red meat dishes, or aged cheeses",2017,04-Feb-2019,5
-2013,Verdelho,Dreamtime,,Big Rivers,New South Wales,,Australia,"seared scallops, or grilled shrimp",2015,2016,4
-2013,Zinfandel,Fossil Canyon,Assorted,Paso Robles,,California,,"barbecued meats, or pepperoni pizza",2016,30-Sep-2020,4
-2012,Merlot,Indian Creek,Assorted,,Santa Rosa,California,,"pot roast, or a veggie burger",2016,Wine had turned,0
-2013,Cabernet Sauvignon,Las Prisas,,Cachapoal Valley,,,Chile,"lamb stew, or a tri-tip steak",2016,11-Dec-2017,4
-2011,Merlot Blend,Pierre de Comty D'Argencour,Pierre de Comty D'Argencour,Bordeaux Region,,,France,hearty stews or cassaroles,2016,25-Jun-2018,4
-2012,Cabernet Sauvignon,Quail Hill Winery,Assorted,Napa Valley,,California,,lamb or beef dishes,2016,,
-2014,Chardonnay,Flowers,Flowers,Sonoma County,Cazadero,California,,chicken florentine,2018,06-Sep-2017,5
-2013,Pinot Noir,Allan Scott,Scott Family,,Marlborough,,New Zealand,,2017,22-Aug-2018,5
-2012,Merlot,Freemark Abbey,Assorted,Napa Valley,Oakville,California,,,2016,24-Aug-2018,
-2013,Pinot Noir,Soléna,Domaine Danielle Laurent,Williamette Valley,Dundee,Oregon,,,2017,03-Mar-2019,5
-2014,Pinot Noir,Rodney Strong Estate,Rodney Strong,"Russian River Valley, Sonoma",Healdsburg,California,,,,19-Jan-2020,5
-2018,Pinot Noir,Cloudnine,Cloudnine,Williamette Valley,Dundee,Oregon,,,2021,27-Apr-2020,5
-2017,Pinot Noir,Sterling Vintner's Collection,Assorted,Sonoma County,Sonoma,California,,,2021,15-Mar-2022,5
-2020,Cabernet Sauvignon,Meiomi,,Lodi,Acampo,California,,,,28-Jul-2023,5
-2021,Pinot Noir,Williamette Valley,Williamette Valley,Williamette Valley,Turner,Oregon,,,,28-Jul-2023,5
-2019,Reisling,Carl Reh,Piesporter Michelsberg,Mosel,,,Germany,dishes with a little sweetness or spice,,26-Sep-2023,5
-2021,Pinot Noir,MacMurray Estates,MacMurray Estates,"Russian River Valley, Sonoma",Healdsburg,California,,,2026,,4
-2024,Sauvignon Blanc,La Crema,Assorted,Sonoma County,Santa Rosa,California,,,,18-Sep-2026,4
-2022,Cabernet Sauvignon,Mountain View,Slide Ranch,Paso Robles,,California,,,,19-May-2026,5
-2022,Chianti,Poggiotondo,,Tuscany,,,Italy,,,13-Nov-2025,5
-2022,Cabernet Sauvignon,Josh,,"Russian River Valley, Sonoma",Hopland,California,,,,,5
-2022,Pinot Noir,Decoy,Assorted,Napa Valley,American Canyon ,California,,,,01-Oct-2026,5
-2022,Reisling,Prinzsalm,Weingut Prinz Salm ,Nahe,,,Germany,,,10-Sep-2025,5
-2019,Bourdeaux,Chateau Saint-Aubin,,"Médoc, Cru Bourgeois",,,France,,2030,09-Sep-2025,5
-2023,Chardonay,La Crema,Assorted,Sonoma County,Santa Rosa,California,,,,04-Oct-2026,4
-2024,Chardonay,Decoy,Assorted,Napa Valley,American Canyon ,California,,,,19-Oct-2026,4
-2021,Cabernet Sauvignon,Silver Oak,Estate Owned,"Alexander Valley, Sonoma County",Healdsburg,California,,,,17-Oct-2026,5
-2014,Cabernet Sauvignon,Silver Oak,Estate Owned,"Alexander Valley, Sonoma County",Healdsburg,California,,,,29-Nov-2017,5
-1978,Bordeaux,Chateau Saint-Pierre,,"Saint-Julien, Medoc",Bordeaux,,France,,,17-Nov-2016,5
-2023,Cabernet Sauvignon,Francis Coppola,Assorted,Sonoma County,Geyerville,California,,,,24-Oct-2026,4
-2024,Pinot Noir,Chalk Hill,Assorted,Sonoma County,Healdsburg,California,,,,03-Nov-2026,5
-2024,Sauvignon Blanc,Wairau River,Rose Family,Marlborough,Marlborough,,New Zealand,,,14-Nov-2026,5
-2024,Pinot Noir,Josh Cellars,Assorted,"Central Coast, Russian River Valley",Hopland,California,,,,01-Dec-2026,5
-2022,Cabernet Sauvignon,Daou,Assorted,Paso Robles,Paso Robles,California,,,,28-Nov-2026,5
-2023,Cabernet Sauvignon,Josh Cellars,Assorted,"Central Coast, Russian River Valley",Hopland,California,,,,26-Nov-2026,5
-2023,Cabernet Sauvignon,Daou,Assorted,Paso Robles,Paso Robles,California,,,,04-Dec-2026,5
-2023,Cabernet Sauvignon,Rodney Strong Estate,Assorted,"Alexander Valley, Sonoma County",Healdsburg,California,,,,12-Dec-2026,5
+Year,Variety,Winery,Vineyard,Appellation/Region,City,State_Province,Country,Food Pairing,Opened,Rating (out of 5),Points
+2009,Pinot Noir,Green Groves,Green Groves,"Russian River Valley, Sonoma County",,California,,"beef stew, or prime rib",11-Mar-2011,5,
+2009,Sauvignon Blanc,Bodega Mariposa Cellars,Assorted,,,California,,"salad w/ fruit-based dressed, or shrimp",14-Mar-2011,4,
+2009,Zinfandel,Long Street Winery,Assorted,,,California,,pizza or pasta dishes,17-Mar-2011,4,
+2009,Cabernet Sauvignon,Silver Pony Ranch,Assorted,Mendocino County,,California,,"burger w/ grilled onions, or pot roast",14-Apr-2011,4,
+2009,Merlot,Bramble Ridge,Assorted,Sonoma County,Santa Rosa,California,,,20-Apr-2011,4,
+2009,Sauvignon Blanc,Bridge Trail Vineyards,Assorted,,,California,,"shellfish, or crab cakes",13-May-2011,4,
+2009,Chardonnay,Jones Bridge Winery,Assorted,Sonoma County,Santa Rosa,California,,"chicken-noodle casserole, grilled cheese",25-May-2011,4,
+2009,Sauvignon Blanc,Willow Springs Cellars,Assorted,Sonoma County,Santa Rosa,California,,"shellfish, fish-based soup",25-May-2011,4,
+2009,Cabernet Sauvignon,Hooper's Hall,Assorted,Sonoma County,Santa Rosa,California,,grilled burger w/ provolone,13-Aug-2011,4,
+2009,Pinot Grigio,Charing Cross,Assorted,Monterey County,,California,,"fish drizzled w/ lemon, or pasta with a white sauce",17-Nov-2011,4,
+2006,Pinot Noir,La Crema,Assorted,Sonoma County,Santa Rosa,California,,"beef stew, prime rib, steak",19-Nov-2011,5,
+2009,Pinot Grigio,Ashford Cellars,,Monterey County,,California,,"seared scallops in lemon-butter sauce, or chicken fried steak",24-Nov-2011,4,
+2010,Viognier,Clark Road Vitners,Matt Manna Ranch,,Clarksburg,California,,"Chinese-style orange chicken, or fruit-based salad",24-Nov-2011,4,
+2009,Sauvignon Blanc,Cross Creek Winery,Assorted,Sonoma County,Santa Rosa,California,,"grilled shrimp, or crab cakes",24-Nov-2011,4,
+2009,Syrah,Olivia's Choice,Assorted,Sonoma County,Santa Rosa,California,,"lamb stew, or barbecued chicken",24-Nov-2011,4,
+2010,Shiraz-Cabernet Sauvignon,Penman Family,Penman Family,,,,South Eastern Australia,"lamb chops, or a pepper steak",24-Nov-2011,5,
+2009,Merlot,Rock Gate Winery,Assorted,Sonoma County,Santa Rosa,California,,"meatloaf, or roast beef sandwich",01-Feb-2012,4,
+2009,Merlot,Alderwood Creek Vineyards,,Sonoma County,Santa Rosa,California,,"meatloaf, or pizza w/ black olives",01-Apr-2012,4,
+2009,Pinot Blanc,Indian Creek,Assorted,Sonoma County,Santa Rosa,California,,"chicken salad, or grilled fish",11-Jul-2012,4,
+2010,Merlot,Bridge Trail Vineyards,Assorted,,,California,,"grilled mushroom burger, cheese pizza",23-Aug-2012,4,
+2011,Pinot Noir,Viña Ventisquero,Assorted,Casablanca Valley,,,Chile,"seafood, or white meat dishes",24-Dec-2012,5,
+2010,Chardonnay,Drury Farm,Berton Family Vineyards,,,,South Eastern Australia,salmon cakes with saffron aioli,27-Dec-2012,3,
+2008,Pinot Noir,Chalone Vineyard,Chalone Vineyard,Sonoma County,,California,,"beef stew, prime rib, steak",31-Dec-2012,4,
+2009,Merlot,Camden Place Cellars,Assorted,,,California,,"beef-kabobs, or grilled cheddar burger",20-Mar-2013,4,
+2009,Malbec,Andes Nevados,Cruz de Piedra Vineyard,,Maipi,Mendoza,Argentina,"game meats, or pasta w/ red sauce",14-Apr-2013,4,
+2009,Merlot,Hill Haven Vineyards,Assorted,,,California,,"thin-sliced lamb sandwich, or Greek fare",12-May-2013,4,
+2009,Cabernet Sauvignon,Knoll Haven Winery,Assorted,,,California,,"pasta w/ red sauce, or a hamburger",23-Jun-2013,5,
+2009,Pinot Gris,Austin Cooper Cellars,Assorted,,,California,,"broiled halibut, or fried chicken",14-Sep-2013,4,
+2010,Merlot,Acrobat Cellars,Assorted,,,California,,"prime rib, or meatloaf",29-Dec-2013,4,
+2010,Pinot Grigio,Matchmaker,Assorted,San Luis Obispo County,,California,,"sweet ham, sausage, quiche, or vegetarian",03-Jan-2014,4,
+2010,Chardonnay,Braxton Hall,Assorted,,,California,,"pork chops, or halibut with a squeeze of lemon",12-Jan-2014,5,
+2009,Chardonnay,Cloudcrest Winery,Assorted,,,California,,"veal scallopini, or a boneless chicken breast",14-Jan-2014,5,
+2009,Cabernet Sauvignon,Ashfield Cellars,Assorted,,,California,,"grilled steak, or beef pot pie",08-Apr-2014,4,
+2009,Chardonnay,Silver Pony Ranch,Assorted,Mendocino County,,California,,"chicken, pork",08-Jun-2014,5,
+2011,Merlot,Indian Creek,Assorted,Sonoma County,,California,,"beef tenderloiin, or grilled pork chops",09-Jun-2014,4,
+2011,Bordeaux Blanc,Marquis Bataille,,France's Bordeaux Region,,,,oysters or sushi,10-Jun-2014,5,
+2011,Viognier,Clark Road Vitners,Matt Manna Ranch,,Clarksburg,California,,mildly spicy Chinese or Tex-Mex fare,18-Jun-2014,4,
+2012,Sauvignon Blanc,Camden Place Cellars,Assorted,,,California,,"grilled shrimp, or lemon chicken",14-Jul-2014,5,
+2011,Pinot Noir,Tarkettle,Assorted,Sonoma County,,California,,"prime rib au jus, or grilled salmon",06-Aug-2014,5,
+2010,Cabernet Sauvignon,Braxton Hall,Assorted,,,California,,"rack of lamb, or a French dip sandwich",13-Aug-2014,5,
+2012,Chenin Blanc,Matchmaker,Assorted,San Luis Obispo County,,California,,"vegetarian dishes, or summer salads",23-Aug-2014,4,
+2010,Sauvignon Blanc,T. Cassidy Wines,Assorted,,,California,,"lobster, scallops, or shrimp",07-Dec-2014,4,
+2011,Sauvignon Blanc,Long Street Winery,Assorted,,,California,,"shellfish, or lemon chicken",11-Dec-2014,5,
+2010,Sauvignon Blanc,Acrobat Cellars,Assorted,,,California,,"shellfish dishes, or lemon chicken",14-Dec-2014,4,
+2010,Cabernet Sauvignon,Crown Peak Winery,Assorted,,,California,,"grilled meats, or strong cheeses",17-Dec-2014,4,
+2010,Pinot Noir,The Fog,Assorted,Monterey County,,California,,"grilled salmon, or paprika sprinkled crab cakes",24-Dec-2014,4,
+2010,Pinot Noir,Ballard Lane,,Central Coast,,California,,"duck, or steak with mushrooms",04-Jan-2015,4,
+2010,Chardonnay,Iron Rock Cellars,Assorted,,,California,,pork chops w/ baked cinnamon apples,28-Jan-2015,5,
+2011,Merlot,El Tiburon Cellars,Assorted,,,California,,grilled chicken or mushroom pizza,14-Feb-2015,4,
+2010,Sauvignon Blanc,Knoll Haven Winery,Assorted,,,California,,"goat cheese, shellfish, curries",21-Feb-2015,4,
+2010,Chardonnay,Crown Peak Winery,Assorted,,,California,,"white fish, or pork chops",10-Mar-2015,4,
+2012,Shiraz,Wollombi Pass,Assorted,,,,South Eastern Australia,"lamb stew, or a pepperoni pizza",04-Apr-2015,4,
+2012,Cabernet Sauvignon,Felino,Viña Cobos,,Mendoza,,Argentina,,22-Aug-2015,5,
+2011,Merlot,Silver Pony Ranch,Assorted,Mendocino County,,California,,"red meat dishes, or grilled chicken",20-Sep-2015,5,
+2011,Macabeo,La Villa Real,La Villa Real,La Mancha Region,,,Spain,"seafood paella, Manchego cheese, or white meat chicken",22-Sep-2015,4,
+2009,Pinot Noir,Sinful Vine,Big Barrel Farm & Vineyard,"Williamette Valley, Oregon",,Oregon,,"grilled salmon, or a mushroom pizza",27-Sep-2015,4,
+2008,Zinfandel,Oakdale Vineyards,Assorted,,,California,,"barbecued meats, or pizza",31-Oct-2015,5,
+2011,Pinot Grigio,Matchmaker,Assorted,San Luis Obispo County,,California,,"seafood, or light pasta dishes",02-Nov-2015,4,
+2010,Chardonnay,Willow Springs Cellars,Assorted,,,California,,"chicken-noodle casserole, or turkey pot pie",10-Nov-2015,5,
+2010,Syrah,Cross Creek Winery,Assorted,,,California,,"beef stew, game dishes",20-Nov-2015,5,
+2012,Nero d'Avola,Viaggiatorre,,Terre Sicilianne,,,Italy,"eggplant and tomato pasta, or chili con carne",29-Nov-2015,4,
+2011,Merlot,Quail Hollow Winery,Assorted,,,California,,dark-meat chicken or turkey,03-Dec-2015,4,
+2011,Cabernet Sauvignon,Hill Haven Vineyards,Assorted,,,California,,lamb stew or meatloaf,10-Dec-2015,4,
+2011,Pinot Gris,Wild Brush Cellars,Assorted,Yakima Valley,,Washington,,"fish tacos, or grilled roasted chicken",14-Dec-2015,4,
+2011,Chardonnay-Semillon,Hilldale Rise,Assorted,,,,South Eastern Australia,"shellfish, or creamy clam chowder",24-Dec-2015,4,
+2012,Merlot,Cloudcrest Winery,Assorted,,,California,,"a grilled burger with cheddar cheese, or a roast beef sandwich",28-Dec-2015,5,
+2010,Pinot Noir,Smith and Son Wine Co.,Assorted,Santa Barbara County,King City,California,,,08-Jan-2016,5,
+2011,Cabernet Sauvignon,Mayfield Cellars,Assorted,,,California,,"roasted meats, or blue cheese",15-Jan-2016,4,
+2011,Shiraz,Doncaster Estate,Assorted,,,,South Eastern Australia,"grilled meats, or a four-cheese pizza",22-Jan-2016,4,
+2010,Cadillac Red Blend,Chateau Clos La Chapelle,Cotes de Bordeaux Cadillac,Bordeaux Region,,,France,grilled pork with rosemary,29-Jan-2016,4,
+2012,Merlot,Willow Springs Cellars,Assorted,,,California,,"charcuterie, or prime rib",16-Feb-2016,4,
+2011,Pinot Noir,The Ned 'Southern Valleys',,Southern Valleys Area,Marlborough,,New Zealand,duck or venison with a berry sauce,28-Feb-2016,5,
+2012,Cabernet Sauvignon,3 Muses Cellars,Assorted,,,California,,"a grilled burger with cheddar cheese, or a Philly cheesesteak sandwich",25-Apr-2016,4,
+2012,Chardonnay,Indian Creek,Assorted,,Santa Rosa,California,,,19-Jun-2016,4,
+2013,Pinot Noir,Martinelli,Martinelli,Russian River Valley,Windsor,California,,,11-Jul-2016,5,
+2012,Pinot Noir,Nu Wines,Assorted,Monterey County,,California,,"grilled salmon, or duck dishes",29-Sep-2016,4,
+2011,Pinot Noir,Freestone Hills,Freestone Hills,Sonoma County,,California,,,28-Nov-2016,5,
+2013,Chardonnay-Semillon,Doncaster Estate,Assorted,,,,South Eastern Australia,"fish tacos, or seared scallops",09-Jan-2017,5,
+2013,Cabernet Sauvignon,Indian Creek,Assorted,,Santa Rosa,California,,"a grilled steak, or lamb-based dishes",14-Feb-2017,4,
+2012,Pinot Noir,Kensington Familiy Cellars,Assorted,Sonoma County,,California,,"salmon, or a mushroom pizza",26-Feb-2017,4,
+2010,Cabernet Sauvignon,Jones Bridge Winery,Assorted,Sonoma County,Santa Rosa,California,,,12-Mar-2017,4,
+2013,Sauvignon Blanc,Heitz Cellars,Assorted,Napa Valley,St. Helena,California,,,22-Mar-2017,4,
+2013,Cabernet Sauvignon,Obsidian Ridge,Obsidian Ridge,"Red Hills Lake County, Napa Valley",Sonoma,California,,,18-Apr-2017,5,
+2012,Pinot Noir,Seraphim,Neuquen,"Patagonia, Argentina",,,,"ravioli, white meats, or risotto",30-Apr-2017,4,
+2010,Burgundy,Louis Jadot,Clos Des Guettes,Savigny-Lès-Beaune,,,France,,03-May-2017,4,
+2014,Carmenere,Casa Silva,Casa Silva,Valle de Colchagua,,,Chile,,09-Jul-2017,5,
+2013,Sauvignon Blanc,Duckhorn,Duckhorn,Napa Valley,St. Helena,California,,,06-Aug-2017,4,
+2012,Cabernet Sauvignon,Quail Hollow Winery,Assorted,,,California,,"lamb, or beef dishes",07-Aug-2017,4,
+2012,Cabernet Sauvignon,Camden Place Cellars,Assorted,,,California,,"beef pot pie, or beef stew",Gave as Gift,,
+2013,Sauvignon Blanc,3 Muses Cellars,Assorted,,Santa Rosa,California,,"shellfish, salads, or green vegetables",Gave away as gift,,
+2012,Merlot,Braxton Hall,Assorted,,,California,,"a Kobe burger with carmelized onions, or beef stew",17-Dec-2017,4,
+2012,Rouge,Domaine du Lirou,Domaine du Lirou,Languedoc Region,,,France,"red meat dishes, or aged cheeses",04-Feb-2019,5,
+2013,Verdelho,Dreamtime,,Big Rivers,New South Wales,,Australia,"seared scallops, or grilled shrimp",2016,4,
+2013,Zinfandel,Fossil Canyon,Assorted,Paso Robles,,California,,"barbecued meats, or pepperoni pizza",30-Sep-2020,4,
+2012,Merlot,Indian Creek,Assorted,,Santa Rosa,California,,"pot roast, or a veggie burger",Wine had turned,0,
+2013,Cabernet Sauvignon,Las Prisas,,Cachapoal Valley,,,Chile,"lamb stew, or a tri-tip steak",11-Dec-2017,4,
+2011,Merlot Blend,Pierre de Comty D'Argencour,Pierre de Comty D'Argencour,Bordeaux Region,,,France,hearty stews or cassaroles,25-Jun-2018,4,
+2012,Cabernet Sauvignon,Quail Hill Winery,Assorted,Napa Valley,,California,,lamb or beef dishes,,,
+2014,Chardonnay,Flowers,Flowers,Sonoma County,Cazadero,California,,chicken florentine,06-Sep-2017,5,
+2013,Pinot Noir,Allan Scott,Scott Family,,Marlborough,,New Zealand,,22-Aug-2018,5,
+2012,Merlot,Freemark Abbey,Assorted,Napa Valley,Oakville,California,,,24-Aug-2018,,
+2013,Pinot Noir,Soléna,Domaine Danielle Laurent,Williamette Valley,Dundee,Oregon,,,03-Mar-2019,5,
+2014,Pinot Noir,Rodney Strong Estate,Rodney Strong,"Russian River Valley, Sonoma",Healdsburg,California,,,19-Jan-2020,5,
+2018,Pinot Noir,Cloudnine,Cloudnine,Williamette Valley,Dundee,Oregon,,,27-Apr-2020,5,
+2017,Pinot Noir,Sterling Vintner's Collection,Assorted,Sonoma County,Sonoma,California,,,15-Mar-2022,5,
+2020,Cabernet Sauvignon,Meiomi,,Lodi,Acampo,California,,,28-Jul-2023,5,
+2021,Pinot Noir,Williamette Valley,Williamette Valley,Williamette Valley,Turner,Oregon,,,28-Jul-2023,5,
+2019,Riesling,Carl Reh,Piesporter Michelsberg,Mosel,,,Germany,dishes with a little sweetness or spice,26-Sep-2023,5,
+2021,Pinot Noir,MacMurray Estates,MacMurray Estates,"Russian River Valley, Sonoma",Healdsburg,California,,,,4,
+2024,Sauvignon Blanc,La Crema,Assorted,Sonoma County,Santa Rosa,California,,,18-Sep-2026,4,
+2022,Cabernet Sauvignon,Mountain View,Slide Ranch,Paso Robles,,California,,,19-May-2026,5,
+2022,Chianti,Poggiotondo,,Tuscany,,,Italy,,13-Nov-2025,5,
+2022,Cabernet Sauvignon,Josh,,"Russian River Valley, Sonoma",Hopland,California,,,,5,
+2022,Pinot Noir,Decoy,Assorted,Napa Valley,American Canyon ,California,,,01-Oct-2026,5,
+2022,Riesling,Prinzsalm,Weingut Prinz Salm ,Nahe,,,Germany,,10-Sep-2025,5,
+2019,Bordeaux,Chateau Saint-Aubin,,"Médoc, Cru Bourgeois",,,France,,09-Sep-2025,5,
+2023,Chardonnay,La Crema,Assorted,Sonoma County,Santa Rosa,California,,,04-Oct-2026,4,
+2024,Chardonnay,Decoy,Assorted,Napa Valley,American Canyon ,California,,,19-Oct-2026,4,
+2021,Cabernet Sauvignon,Silver Oak,Estate Owned,"Alexander Valley, Sonoma County",Healdsburg,California,,,17-Oct-2026,5,93
+2014,Cabernet Sauvignon,Silver Oak,Estate Owned,"Alexander Valley, Sonoma County",Healdsburg,California,,,29-Nov-2017,5,93
+1978,Bordeaux,Chateau Saint-Pierre,,"Saint-Julien, Medoc",Bordeaux,,France,,17-Nov-2016,5,
+2023,Cabernet Sauvignon,Francis Coppola,Assorted,Sonoma County,Geyerville,California,,,24-Oct-2026,4,
+2024,Pinot Noir,Chalk Hill,Assorted,Sonoma County,Healdsburg,California,,,03-Nov-2026,5,
+2024,Sauvignon Blanc,Wairau River,Rose Family,Marlborough,Marlborough,,New Zealand,,14-Nov-2026,5,89
+2024,Pinot Noir,Josh Cellars,Assorted,"Central Coast, Russian River Valley",Hopland,California,,,01-Dec-2026,5,89
+2022,Cabernet Sauvignon,Daou,Assorted,Paso Robles,Paso Robles,California,,,28-Nov-2026,5,91
+2023,Cabernet Sauvignon,Josh Cellars,Assorted,"Central Coast, Russian River Valley",Hopland,California,,,26-Nov-2026,5,91
+2023,Cabernet Sauvignon,Daou,Assorted,Paso Robles,Paso Robles,California,,,04-Dec-2026,5,91
+2023,Cabernet Sauvignon,Rodney Strong Estate,Assorted,"Alexander Valley, Sonoma County",Healdsburg,California,,,12-Dec-2026,5,92
+2023,Cabernet Sauvignon,Daou,Assorted,Paso Robles,Paso Robles,California,,,14-Dec-2026,5,91
+2024,Pinot Noir,Chalk Hill,Assorted,Sonoma County,Healdsburg,California,,,17-Dec-2026,5,92

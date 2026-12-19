@@ -1,6 +1,8 @@
 {{- /* Renders assets/data/wines.csv. Refresh it with `just update-wines`. */ -}}
 {{- $rows := resources.Get "data/wines.csv" | transform.Unmarshal -}}
 {{- $header := index $rows 0 -}}
+{{- /* Optional column, a 100-point score. It shows once the sheet has it. */ -}}
+{{- $hasPoints := in $header "Points" -}}
 
 {{- /* Spelling fixes, so one variety does not show up twice in the filter. */ -}}
 {{- $varietyFixes := dict "Bourdeaux" "Bordeaux" "Chardonay" "Chardonnay" "Reisling" "Riesling" "Voignier" "Viognier" -}}
@@ -43,6 +45,7 @@
     "country" $country
     "opened" $opened
     "rating" (index $row "Rating (out of 5)")
+    "points" (index $row "Points")
     "sortKey" $sortKey
   ) -}}
   {{- with $variety -}}{{- $varieties = $varieties | append . -}}{{- end -}}
@@ -80,6 +83,9 @@
         <option value="7:desc">Opened, newest first</option>
         <option value="7:asc">Opened, oldest first</option>
         <option value="8:desc">Rating, highest first</option>
+        {{- if $hasPoints }}
+        <option value="9:desc">Points, highest first</option>
+        {{- end }}
         <option value="0:desc">Year, newest first</option>
         <option value="0:asc">Year, oldest first</option>
         <option value="1:asc">Variety, A to Z</option>
@@ -96,6 +102,9 @@
       <tr>
         {{- range slice "Year" "Variety" "Winery" "Appellation/Region" "City" "State" "Country" "Opened" "Rating" }}
         <th scope="col">{{ . }}</th>
+        {{- end }}
+        {{- if $hasPoints }}
+        <th scope="col">Points</th>
         {{- end }}
       </tr>
     </thead>
@@ -116,6 +125,9 @@
             <span class="wine-list__stars" role="img" aria-label="{{ $stars }} out of 5">{{ strings.Repeat $stars "★" }}{{ strings.Repeat (sub 5 $stars) "☆" }}</span>
           {{- end -}}
         </td>
+        {{- if $hasPoints }}
+        <td data-label="Points">{{ .points }}</td>
+        {{- end }}
       </tr>
       {{- end }}
     </tbody>

@@ -14,7 +14,6 @@ showPagination: false
 showTableOfContents: false
 ---
 
-A running log of the wines I have opened and what I thought of them. Pick a
-variety or winery, or search for a region, city or year.
+A running log of the wines I have opened and what I thought of them. Pick a variety or winery, or search for a region, city or year.
 
 {{< wine-list >}}
