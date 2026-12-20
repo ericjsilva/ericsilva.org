@@ -19,6 +19,6 @@
 		"@biomejs/biome": "^2.6.11",
 		"husky": "^9.1.7",
 		"lint-staged": "^17.7.0",
-		"rumdl": "^0.3.11"
+		"rumdl": "^0.4.1"
 	}
 }
