@@ -105,23 +105,23 @@ Year,Variety,Winery,Vineyard,Appellation/Region,City,State_Province,Country,Food
 2018,Pinot Noir,Cloudnine,Cloudnine,Williamette Valley,Dundee,Oregon,,,27-Apr-2020,5,
 2017,Pinot Noir,Sterling Vintner's Collection,Assorted,Sonoma County,Sonoma,California,,,15-Mar-2022,5,
 2020,Cabernet Sauvignon,Meiomi,,Lodi,Acampo,California,,,28-Jul-2023,5,
-2021,Pinot Noir,Williamette Valley,Williamette Valley,Williamette Valley,Turner,Oregon,,,28-Jul-2023,5,
+2021,Pinot Noir,Williamette Valley,Williamette Valley,Williamette Valley,Turner,Oregon,,,28-Jul-2023,5,91
 2019,Riesling,Carl Reh,Piesporter Michelsberg,Mosel,,,Germany,dishes with a little sweetness or spice,26-Sep-2023,5,
-2021,Pinot Noir,MacMurray Estates,MacMurray Estates,"Russian River Valley, Sonoma",Healdsburg,California,,,,4,
-2024,Sauvignon Blanc,La Crema,Assorted,Sonoma County,Santa Rosa,California,,,18-Sep-2026,4,
+2021,Pinot Noir,MacMurray Estates,MacMurray Estates,"Russian River Valley, Sonoma",Healdsburg,California,,,,4,89
+2024,Sauvignon Blanc,La Crema,Assorted,Sonoma County,Santa Rosa,California,,,18-Sep-2026,4,88
 2022,Cabernet Sauvignon,Mountain View,Slide Ranch,Paso Robles,,California,,,19-May-2026,5,
-2022,Chianti,Poggiotondo,,Tuscany,,,Italy,,13-Nov-2025,5,
-2022,Cabernet Sauvignon,Josh,,"Russian River Valley, Sonoma",Hopland,California,,,,5,
-2022,Pinot Noir,Decoy,Assorted,Napa Valley,American Canyon ,California,,,01-Oct-2026,5,
-2022,Riesling,Prinzsalm,Weingut Prinz Salm ,Nahe,,,Germany,,10-Sep-2025,5,
-2019,Bordeaux,Chateau Saint-Aubin,,"Médoc, Cru Bourgeois",,,France,,09-Sep-2025,5,
-2023,Chardonnay,La Crema,Assorted,Sonoma County,Santa Rosa,California,,,04-Oct-2026,4,
-2024,Chardonnay,Decoy,Assorted,Napa Valley,American Canyon ,California,,,19-Oct-2026,4,
+2022,Chianti,Poggiotondo,,Tuscany,,,Italy,,13-Nov-2025,5,88
+2022,Cabernet Sauvignon,Josh,,"Russian River Valley, Sonoma",Hopland,California,,,,5,89
+2022,Pinot Noir,Decoy,Assorted,Napa Valley,American Canyon ,California,,,01-Oct-2026,5,90
+2022,Riesling,Prinz Salm,Weingut Prinz Salm ,Nahe,,,Germany,,10-Sep-2025,5,89
+2019,Bordeaux,Chateau Saint-Aubin,,"Médoc, Cru Bourgeois",,,France,,09-Sep-2025,5,88
+2023,Chardonnay,La Crema,Assorted,Sonoma County,Santa Rosa,California,,,04-Oct-2026,4,90
+2024,Chardonnay,Decoy,Assorted,Napa Valley,American Canyon ,California,,,19-Oct-2026,4,90
 2021,Cabernet Sauvignon,Silver Oak,Estate Owned,"Alexander Valley, Sonoma County",Healdsburg,California,,,17-Oct-2026,5,93
 2014,Cabernet Sauvignon,Silver Oak,Estate Owned,"Alexander Valley, Sonoma County",Healdsburg,California,,,29-Nov-2017,5,93
-1978,Bordeaux,Chateau Saint-Pierre,,"Saint-Julien, Medoc",Bordeaux,,France,,17-Nov-2016,5,
-2023,Cabernet Sauvignon,Francis Coppola,Assorted,Sonoma County,Geyerville,California,,,24-Oct-2026,4,
-2024,Pinot Noir,Chalk Hill,Assorted,Sonoma County,Healdsburg,California,,,03-Nov-2026,5,
+1978,Bordeaux,Chateau Saint-Pierre,,"Saint-Julien, Medoc",Bordeaux,,France,,17-Nov-2016,5,88
+2023,Cabernet Sauvignon,Francis Coppola,Assorted,Sonoma County,Geyerville,California,,,24-Oct-2026,4,88
+2024,Pinot Noir,Chalk Hill,Assorted,Sonoma County,Healdsburg,California,,,03-Nov-2026,5,92
 2024,Sauvignon Blanc,Wairau River,Rose Family,Marlborough,Marlborough,,New Zealand,,14-Nov-2026,5,89
 2024,Pinot Noir,Josh Cellars,Assorted,"Central Coast, Russian River Valley",Hopland,California,,,01-Dec-2026,5,89
 2022,Cabernet Sauvignon,Daou,Assorted,Paso Robles,Paso Robles,California,,,28-Nov-2026,5,91
@@ -130,3 +130,5 @@ Year,Variety,Winery,Vineyard,Appellation/Region,City,State_Province,Country,Food
 2023,Cabernet Sauvignon,Rodney Strong Estate,Assorted,"Alexander Valley, Sonoma County",Healdsburg,California,,,12-Dec-2026,5,92
 2023,Cabernet Sauvignon,Daou,Assorted,Paso Robles,Paso Robles,California,,,14-Dec-2026,5,91
 2024,Pinot Noir,Chalk Hill,Assorted,Sonoma County,Healdsburg,California,,,17-Dec-2026,5,92
+2024,Cabernet Sauvignon,Josh,,"Russian River Valley, Sonoma",Hopland,California,,,20-Dec-2026,5,89
+2023,Cabernet Sauvignon,Justin,Estate Owned,Paso Robles,Paso Robles,California,,,25-Dec-2026,5,92
